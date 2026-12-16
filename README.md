@@ -14,7 +14,7 @@ Use it for lead generation, CRM enrichment, market mapping, investment research 
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Company Database API](#company-database-api) | `/v2/company` | 1 | Retrieve comprehensive company data including financials, technologies, social profiles, and location by domain name. |
+| [Company Database API](#company-database-api) | `/v2/company` | 100 | Retrieve comprehensive company data including financials, technologies, social profiles, and location by domain name. |
 
 ## Table of contents
 
@@ -46,7 +46,7 @@ pip install requests        # Python
 
 Retrieve comprehensive company data including financials, technologies, social profiles, and location by domain name.
 
-`GET | POST https://api.piloterr.com/v2/company` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/company` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -277,7 +277,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/company` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/company` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Company Database API return?
 
