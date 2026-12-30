@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://www.piloterr.com"><img src="images/banner.png" alt="Company Database Scraper API by Piloterr – scrape Company Database data as JSON" width="100%"></a>
+  <a href="https://www.piloterr.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=company-data-api"><img src="images/banner.png" alt="Company Database Scraper API by Piloterr – scrape Company Database data as JSON" width="100%"></a>
 </p>
 
 # Company Database Scraper API
 
-[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/CFj3ph8aHU) [![Get API key](https://img.shields.io/badge/Piloterr-Get%20a%20free%20API%20key-111827)](https://app.piloterr.com) [![API docs](https://img.shields.io/badge/Docs-OpenAPI-0EA5E9)](https://app.piloterr.com/openapi) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/CFj3ph8aHU) [![Get API key](https://img.shields.io/badge/Piloterr-Get%20a%20free%20API%20key-111827)](https://app.piloterr.com/register?utm_source=github&utm_medium=referral&utm_campaign=company-data-api) [![API docs](https://img.shields.io/badge/Docs-OpenAPI-0EA5E9)](https://app.piloterr.com/openapi) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 The **Piloterr Company Database Scraper API** lets you extract public data from Company Database as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
@@ -30,7 +30,7 @@ Use it for lead generation, CRM enrichment, market mapping, investment research 
 
 ## How it works
 
-1. **Create a free Piloterr account** and copy your API key from the [dashboard](https://app.piloterr.com).
+1. **Create a free Piloterr account** and copy your API key from the [dashboard](https://app.piloterr.com/register?utm_source=github&utm_medium=referral&utm_campaign=company-data-api).
 2. **Send a `GET` (or `POST`) request** to `https://api.piloterr.com/v2/...` with the header `x-api-key: YOUR_API_KEY`.
 3. **Receive structured JSON** — Piloterr handles rendering, proxies, retries and parsing.
 
@@ -52,7 +52,7 @@ Retrieve comprehensive company data including financials, technologies, social p
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
-| `query` | string | ✅ | The domain name of the company to look up. Accepts multiple formats: |
+| `query` | string | ✅ | Website of the company to look up. A bare domain, a www host or a full URL all work; only the registered domain is used. |
 
 ### Python example
 
@@ -209,11 +209,11 @@ Example response from the API reference, abridged — real values depend on the 
 
 | Field | Type | Description |
 |---|---|---|
-| `name` | string |  |
-| `domain` | string |  |
-| `founded` | integer |  |
-| `revenue` | string |  |
-| `location` | object |  |
+| `name` | string | Company name. |
+| `domain` | string | Website domain of the company. |
+| `founded` | integer | Year the company was founded, or null. |
+| `revenue` | string | Revenue range, such as over-1b, or null. |
+| `location` | object | Address, city, lat, lng, postcode, country and country_code of the company. |
 | `location.lat` | string |  |
 | `location.lng` | string |  |
 | `location.city` | string |  |
@@ -221,16 +221,16 @@ Example response from the API reference, abridged — real values depend on the 
 | `location.country` | string |  |
 | `location.postcode` | string |  |
 | `location.country_code` | string |  |
-| `domain_tld` | string |  |
-| `industries` | string[] |  |
-| `updated_at` | null |  |
-| `description` | string |  |
-| `domain_name` | string |  |
-| `staff_range` | string |  |
-| `phone_number` | string |  |
-| `technologies` | string[] |  |
-| `business_type` | null |  |
-| `social_networks` | object |  |
+| `domain_tld` | string | Domain extension, such as com. |
+| `industries` | string[] | Industry tags of the company. |
+| `updated_at` | null | Date of the last analysis of the record, or null. |
+| `description` | string | Presentation text of the company. |
+| `domain_name` | string | Domain without its extension. |
+| `staff_range` | string | Headcount range, such as over-10k, or null. |
+| `phone_number` | string | Company phone number, or null. |
+| `technologies` | string[] | Technologies detected on the website. |
+| `business_type` | null | Legal or business type, or null. |
+| `social_networks` | object | Social profile links and identifiers, such as linkedin, twitter or facebook_id. |
 | `social_networks.twitter` | string |  |
 | `social_networks.youtube` | string |  |
 | `social_networks.facebook` | string |  |
@@ -262,7 +262,7 @@ Ready-to-run examples live in the [`examples/`](examples) folder. Each one reads
 - **No infrastructure** — no proxies, headless browsers or CAPTCHA solving to run yourself.
 - **Structured JSON** — stable, documented fields instead of brittle HTML selectors.
 - **Pay per request** — transparent credit cost per endpoint, failed requests are retried for you.
-- **One API key, hundreds of sources** — Company Database plus many other e-commerce, search and company data endpoints in the [Piloterr library](https://www.piloterr.com/library).
+- **One API key, hundreds of sources** — Company Database plus many other e-commerce, search and company data endpoints in the [Piloterr library](https://www.piloterr.com/library?utm_source=github&utm_medium=referral&utm_campaign=company-data-api).
 - **Any language** — plain HTTPS + JSON, with examples for Python, TypeScript, cURL, PHP, C#, Go, Java, Ruby and Node.js.
 - **Run it over a list** — [Piloterr Dataflow](https://github.com/piloterr/dataflow) calls this API for every row of a CSV or a list, once or on a schedule, and returns the results as a file, an alert or a webhook.
 
@@ -278,7 +278,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/company` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/company` **100**. See the [Piloterr website](https://www.piloterr.com?utm_source=github&utm_medium=referral&utm_campaign=company-data-api) for plans.
 
 ### What data does the Company Database API return?
 
@@ -317,20 +317,20 @@ Use Piloterr from your own language with a typed client:
 ## Support
 
 - 💬 Join the [Piloterr Discord](https://discord.gg/CFj3ph8aHU) to ask questions and share what you build.
-- 📚 Browse the [API reference (OpenAPI)](https://app.piloterr.com/openapi) and the [Piloterr library](https://www.piloterr.com/library).
-- 🔑 [Get your API key](https://app.piloterr.com).
+- 📚 Browse the [API reference (OpenAPI)](https://app.piloterr.com/openapi) and the [Piloterr library](https://www.piloterr.com/library?utm_source=github&utm_medium=referral&utm_campaign=company-data-api).
+- 🔑 [Get your API key](https://app.piloterr.com/register?utm_source=github&utm_medium=referral&utm_campaign=company-data-api).
 
 ---
 
 <p align="center">
-  <a href="https://www.piloterr.com">
+  <a href="https://www.piloterr.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=company-data-api">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg">
       <img src="images/logo.svg" alt="Piloterr" height="32">
     </picture>
   </a>
   <br>
-  <sub>Built by <a href="https://www.piloterr.com">Piloterr</a> — web scraping APIs for e-commerce, search, real estate and more, one API key.</sub>
+  <sub>Built by <a href="https://www.piloterr.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=company-data-api">Piloterr</a> — web scraping APIs for e-commerce, search, real estate and more, one API key.</sub>
 </p>
 
 <sub>Company Database is a trademark of its respective owner. This repository is not affiliated with or endorsed by Company Database. Examples are released under the MIT license.</sub>
